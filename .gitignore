@@ -12,6 +12,7 @@ node_modules/
 
 # dotenv – die .env erzeugt der ddev-Hook aus 1Password
 .env
+.env.tmp
 .env.test
 
 # Caches
