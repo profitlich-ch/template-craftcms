@@ -15,7 +15,9 @@ use yii\web\Response;
  */
 class BildformateController extends Controller
 {
-    public function actionAnstossen(): Response
+    // ?Response: asFailure() liefert bei einem normalen Formular-POST null – Craft setzt die
+    // Fehlermeldung als Flash und rendert die Utility erneut.
+    public function actionAnstossen(): ?Response
     {
         $this->requirePostRequest();
         $this->requirePermission('utility:' . BildformateUtility::id());
